@@ -1,0 +1,8 @@
+> Create a function
+$supabase functions new hello-world
+> Deploy your function
+$supabase functions deploy hello-world --project-ref ujctxssxwslrsxaxqbta
+> Invoke your function
+$curl -L -X POST 'https://ujctxssxwslrsxaxqbta.supabase.co/functions/v1/hello-world' -H 'Authorization: Bearer [YOUR ANON KEY]'--data '{"name":"Functions"}' 
+
+
